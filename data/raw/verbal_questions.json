@@ -1,0 +1,50 @@
+[
+  {
+    "passage_id": "RC_001",
+    "topic": "Corporate Governance & Ethics",
+    "passage_text": "In corporate governance, agency theory posits a fundamental conflict of interest between managers (agents) and shareholders (principals). While shareholders seek to maximize long-term equity value, managers may prioritize short-term personal compensation, job security, or corporate expansion over efficiency. To mitigate this divergence, boards of directors deploy incentive alignment structures, such as stock options or performance-conditioned bonuses. However, critical theorists argue that these financial mechanisms can unintentionally incentivize aggressive accounting practices or high-risk operational maneuvers, thereby exacerbating the very governance risks they were designed to curb.",
+    "questions": [
+      {
+        "question_id": "Q_101",
+        "question_type": "Critical Reading - Inference",
+        "question_text": "Which of the following can be inferred from the passage regarding stock options in corporate governance?",
+        "options": {
+          "A": "They are universally accepted by critical theorists as efficient risk-mitigation solutions.",
+          "B": "They are designed to align the financial motives of company managers with those of equity holders.",
+          "C": "They completely eliminate the conflict of interest inherent in agency theory.",
+          "D": "They prioritize corporate expansion and management job security over shareholder value."
+        },
+        "correct_answer": "B",
+        "explanation_matrix": {
+          "A": "Incorrect. The passage explicitly states that critical theorists challenge these mechanisms, arguing they can introduce or exacerbate operational and governance risks rather than being universally accepted.",
+          "C": "Incorrect. The text implies that stock options act as mitigation strategies, but it emphasizes that they can introduce unintended risks, meaning they do not completely eliminate the underlying conflicts.",
+          "D": "Incorrect. The passage states that managers—not stock options—tend to prioritize corporate expansion and job security. Stock options are deployed by boards as a counter-measure to shift focus back to equity value."
+        }
+      }
+    ]
+  },
+  {
+    "passage_id": "RC_002",
+    "topic": "Macroeconomics & Monetary Policy",
+    "passage_text": "Monetary neutrality is the economic proposition that changes in the money supply affect only nominal variables—such as prices, wages, and exchange rates—with zero impact on real variables, like real gross domestic product (GDP), employment, and consumption. Classical economists argue that this principle holds true in the long run because prices eventually adjust fully to equilibrium. However, Keynesian frameworks assert that in the short run, structural price stickiness and informational friction prevent immediate market clearing, meaning an expansionary monetary policy can temporarily stimulate real economic output and lower unemployment.",
+    "questions": [
+      {
+        "question_id": "Q_102",
+        "question_type": "Theoretical Contrast",
+        "question_text": "According to the passage, classical and Keynesian economists disagree primarily on which of the following points?",
+        "options": {
+          "A": "Whether a change in the money supply impacts nominal variables like market prices.",
+          "B": "The immediate capability of an expansionary monetary policy to alter real economic output.",
+          "C": "The long-run validity of price adjustments returning a market to natural equilibrium.",
+          "D": "The baseline assertion that employment numbers qualify as a real economic variable."
+        },
+        "correct_answer": "B",
+        "explanation_matrix": {
+          "A": "Incorrect. Both frameworks agree that money supply adjustments affect nominal variables; their divergence lies strictly in whether real variables are altered in the short run.",
+          "C": "Incorrect. The passage frames the dispute around short-run price stickiness and immediate effects. It notes that classical economists focus on the long run, but does not indicate that Keynesians reject long-run equilibrium entirely.",
+          "D": "Incorrect. Both classical and Keynesian economists accept employment as a fundamental real economic variable. The disagreement rests entirely on whether changes in the money supply can actively manipulate it."
+        }
+      }
+    ]
+  }
+]
